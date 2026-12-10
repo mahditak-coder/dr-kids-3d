@@ -1,0 +1,29 @@
+[15808:15839:1210/153722.701368:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15841: Permission denied (13)
+[15808:15839:1210/153722.896272:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15873: Permission denied (13)
+[15808:15839:1210/153723.018176:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15902: Permission denied (13)
+[15808:15839:1210/153723.109946:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15913: Permission denied (13)
+[15808:15839:1210/153723.114996:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15914: Permission denied (13)
+[15808:15839:1210/153723.244750:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15957: Permission denied (13)
+[15808:15839:1210/153723.261372:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15959: Permission denied (13)
+[15808:15839:1210/153723.271166:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15967: Permission denied (13)
+[15808:15839:1210/153723.315748:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 15989: Permission denied (13)
+[15808:15839:1210/153723.410984:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 16007: Permission denied (13)
+[15808:15839:1210/153723.421191:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 16008: Permission denied (13)
+[15841:15841:1210/153724.065049:ERROR:./../src/gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+[15841:15841:1210/153724.345315:ERROR:./../src/gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xb400007c443efc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1210/153724.472924:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/153724.475500:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/153724.481227:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/153724.482992:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[16008:16008:1210/153724.578773:ERROR:../src/gpu/ipc/client/command_buffer_proxy_impl.cc:476] GPU state invalid after WaitForGetOffsetInRange.
+[15808:15808:1210/153724.580365:ERROR:./../src/content/browser/gpu/gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=11
+[15808:15839:1210/153724.588722:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 16050: Permission denied (13)
+[16050:16050:1210/153724.650637:ERROR:./../src/gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+[16050:16050:1210/153724.771269:ERROR:./../src/gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xb400007c0203b400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1210/153724.897366:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/153724.897617:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/153724.898935:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/153724.899336:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[16008:16008:1210/153724.989170:ERROR:../src/gpu/ipc/client/command_buffer_proxy_impl.cc:476] GPU state invalid after WaitForGetOffsetInRange.
+[15808:15808:1210/153724.993559:ERROR:./../src/content/browser/gpu/gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=11
+[15808:15839:1210/153725.010365:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 16074: Permission denied (13)

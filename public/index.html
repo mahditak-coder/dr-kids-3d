@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#bde6ff" />
+    <meta name="description" content="بازی سه‌بعدی دکتری برای کودکان زیر ده سال؛ پنج مرحله معاینه، درمان و مراقبت از خرس کوچولو." />
+    <title>دکتر کوچک | بازی سه‌بعدی برای کودکان</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage" aria-label="صحنه سه‌بعدی کلینیک خرس کوچولو"></div>
+
+      <header class="hud">
+        <div class="hud-right">
+          <span id="level-pill" class="pill">مرحله ۱ از ۵</span>
+          <span id="stars" class="stars" aria-label="ستاره‌ها">☆</span>
+        </div>
+        <div class="hud-left">
+          <button id="speak" class="icon-btn" type="button" aria-label="خواندن راهنما">🔊</button>
+          <button id="mute" class="icon-btn" type="button" aria-label="قطع یا وصل صدا" aria-pressed="false">🎵</button>
+        </div>
+      </header>
+
+      <div id="dots" class="dots" aria-hidden="true"></div>
+      <p id="instruction" class="instruction" role="status"></p>
+      <p id="tool-hint" class="tool-hint"></p>
+
+      <div id="wait-bar" class="wait-bar" hidden><div id="wait-fill" class="wait-fill"></div></div>
+      <div id="sheet" class="sheet" hidden></div>
+      <div id="toast" class="toast" role="alert" hidden></div>
+
+      <div id="start-screen" class="overlay">
+        <div class="panel">
+          <p class="kicker">بازی سه‌بعدی برای زیر ۱۰ سال</p>
+          <h1>🧸 دکتر کوچک</h1>
+          <p>خرس کوچولو بیمار است! ابزار درست را بردار، او را معاینه کن و پنج مرحله را کامل کن.</p>
+          <ul class="how">
+            <li>👆 ابزار را از سینی انتخاب کن</li>
+            <li>🩺 جای درست روی خرس را لمس کن</li>
+            <li>⭐ ستاره جمع کن</li>
+          </ul>
+          <button id="start-button" class="big-btn" type="button">شروع بازی</button>
+        </div>
+      </div>
+
+      <div id="level-screen" class="overlay" hidden>
+        <div class="panel">
+          <p class="kicker">مرحله تمام شد!</p>
+          <h2>آفرین! 🎉</h2>
+          <p id="level-stars" class="big-stars">★★★</p>
+          <button id="next-button" class="big-btn" type="button">مرحله بعد →</button>
+        </div>
+      </div>
+
+      <div id="final-screen" class="overlay" hidden>
+        <div class="panel">
+          <h2>🎉 دکتر کوچک موفق شد!</h2>
+          <p>خرس کوچولو حالش خوب شد.</p>
+          <p id="final-stars" class="big-stars"></p>
+          <button id="restart-button" class="big-btn" type="button">دوباره بازی کن</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./js/main.mjs"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+✔ every local asset referenced by index.html exists (5.043906ms)
+✔ the 3D engine is vendored locally with its MIT license (offline play) (1.496146ms)
+✔ main entry imports only files that exist (5.273646ms)
+✔ the game ships no network calls and no runtime dependencies (2.485365ms)
+✔ there are exactly five levels, each with a playable sequence (4.905312ms)
+✔ a child can finish all five levels and earn all stars (6.783854ms)
+✔ progress reports level and step positions (0.585ms)
+✔ a wrong tool does not advance and costs a star (0.531562ms)
+✔ tapping without the right tool is rejected with a hint (0.532656ms)
+✔ a wrong body part is a mistake but never a dead end (0.524844ms)
+✔ picking the right tool during a tap step is allowed without a mistake (0.496667ms)
+✔ a wrong answer is rejected, the correct one advances (0.625156ms)
+✔ two mistakes still complete the level with two stars (0.679687ms)
+✔ many mistakes give one star, never zero (0.796094ms)
+✔ restart clears everything (0.501354ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 554.661771
+

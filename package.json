@@ -1,0 +1,12 @@
+{
+  "name": "dr-kids-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "بازی سه‌بعدی دکتری برای کودکان زیر ده سال با پنج مرحله",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/unit test/integration"
+  }
+}

@@ -1,0 +1,16 @@
+# داده خام فروشگاه‌های ایرانی (برداشت مستقیم: 2026-12-10)
+
+## https://cafebazaar.ir/app/faraz.team.kiddoc
+{"name":"بازی دکتری کودک","version":"4850-1.0.0","dateModified":"2025-12-30","rating":{"@type":"AggregateRating","ratingValue":4,"ratingCount":10,"worstRating":0,"bestRating":5},"offers":{"@type":"Offer","price":0,"priceCurrency":"IRR"}}
+install-snippet: نصب ۶۴۰ ۱۰ ۴
+
+## https://cafebazaar.ir/app/com.bubadu.doctorkids
+{"name":"Doctor Kids – دکتر بچه ها","version":"1.70","dateModified":"2026-08-14","rating":{"@type":"AggregateRating","ratingValue":4.4,"ratingCount":6250,"worstRating":0,"bestRating":5},"offers":{"@type":"Offer","price":0,"priceCurrency":"IRR"}}
+install-snippet: نصب ۳
+
+## https://cafebazaar.ir/app/com.bubadu.doctorkids2
+{"name":"Doctor Kids 2 - دکتر کودکان ۲","version":"1.48","dateModified":"2026-08-14","rating":{"@type":"AggregateRating","ratingValue":4.2,"ratingCount":4063,"worstRating":0,"bestRating":5},"offers":{"@type":"Offer","price":0,"priceCurrency":"IRR"}}
+install-snippet: نصب ۳
+
+## https://myket.ir/app/faraz.team.kiddoc
+{"name":"‏بازی دکتری کودک","version":"4850-1.0.0","dateModified":"2026-01-11T09:54:55Z","rating":{"@type":"AggregateRating","ratingValue":3,"ratingCount":4,"bestRating":5,"worstRating":1},"offers":{"@type":"Offer","price":"0","priceCurrency":"IRR"}}

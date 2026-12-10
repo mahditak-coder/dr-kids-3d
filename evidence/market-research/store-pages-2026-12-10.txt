@@ -1,0 +1,73 @@
+# بازبینی مستقیم صفحات فروشگاه (برداشت 2026-12-10)
+
+> این فایل نقل‌قول/استخراج دقیق از صفحات عمومی فروشگاه‌هاست، همراه آدرس منبع.
+> هیچ عددی حدس زده نشده؛ مواردی که در صفحه نبوده‌اند «نامشخص» ثبت شده‌اند.
+
+## 1) Google Play — Pepi Doctor
+منبع: https://play.google.com/store/apps/details?id=com.pepiplay.pepidoctor&hl=en&gl=US
+
+- «Pepi Play · In-app purchases»
+- «3.4 star · 1.79K reviews» (در فایل TSV: 3.3766 از ۱٬۷۸۷ رأی)
+- «5M+ Downloads»
+- «Recommended age for little players: from 2 to 6 years»
+- «5 different educational child friendly game situations: cure flu, x-ray broken bone, become a dentist and heal a tooth»
+- «Learn about more than 20 kinds of the most interesting doctor's tools»
+- Data safety: «No data shared with third parties» · «No data collected»
+- نظر کاربر (Hoor fatima، دسامبر ۲۰۲۵): «oh so now all the game wants money ... First people download it and then to play this they have to paid.»
+- نظر کاربر (John Merritt، ژوئیه ۲۰۲۴): «U HAVE TO PAY FOR EVERYTHING! ... BUT ITS EXPENSIVE? .... U have to pay for every little nook and cranny»
+
+## 2) Google Play — Doctor Kids 2 (Bubadu)
+منبع: https://play.google.com/store/apps/details?id=com.bubadu.doctorkids2&hl=en&gl=US
+
+- «FM by Bubadu · Contains ads · In-app purchases»
+- «4.0 star · 46.2K reviews»
+- «10M+ Downloads»
+- برچسب‌ها: «Offline» · «Single player» · «Simulation»
+- «6 thematic minigames» (lungs, throat, head lice, stomach, neurology, ambulance)
+- Data safety: «This app may share these data types with third parties: App activity, App info and performance, and Device or other IDs»
+- Data safety: «This app may collect these data types: App activity and App info and performance» · «Data is encrypted in transit»
+- «certified compliant with the Children's Online Privacy Protection Act (COPPA) by FTC approved COPPA safe harbor PRIVO»
+
+## 3) Google Play — Baby Panda's Town: Hospital (BabyBus)
+منبع: https://play.google.com/store/apps/details?id=com.sinyee.babybus.townhospital&hl=en&gl=US
+
+- «BabyBus · Contains ads · In-app purchases»
+- «4.5 star · 13.9K reviews»
+- «10M+ Downloads»
+- «5 floors and 40+ characters» · «Offline»
+- Data safety: «No data shared with third parties» · «This app may collect these data types: Personal info, Financial info and 2 others»
+- نظر کاربر (Jammu Jameela، دسامبر ۲۰۲۶): «good app, adds are frequently coming. also, we cannot use every parts of the hospital. so, three stars»
+- نظر کاربر (Urvi Soni، نوامبر ۲۰۲۶): «to remove ads but this game is so enjoyable i rate four ... when they will remove ads i will give them five»
+- نظر کاربر (Mohamed Irfan، ژوئیه ۲۰۲۶): «the premium pack is very high budget»
+
+## 4) کافه‌بازار — بازی دکتری کودک (فراز تیم)
+منبع: https://cafebazaar.ir/app/faraz.team.kiddoc
+
+- نصب ۶۴۰ · امتیاز ۴ از ۵ بر اساس ۱۰ رأی
+- نسخه ۴۸۵۰-۱.۰.۰ · حجم ۵۴ مگابایت · آخرین به‌روزرسانی ۹ دی ۱۴۰۴
+- قیمت ۰ IRR (JSON-LD صفحه)
+- توضیح محصول: «در نقش یک دکتر متخصص ... از اتاق اورژانس تا اتاق جراحی ... دماسنج، گوشی پزشکی، اشعه ایکس و MRI»
+- نظر (حورا): «تمام مرحله ها بعد از 16 مرحله دیگه تکراری»
+- نظر (تلکرام): «وقتی میریم روش تکراری میاد ... یک ستاره هم براش زیاده»
+
+## 5) مایکت — بازی دکتری کودک (فراز تیم)
+منبع: https://myket.ir/app/faraz.team.kiddoc
+
+- تعداد دانلود ۴۰۰ · امتیاز ۳.۰ از ۴ نظر · حجم ۵۴ مگابایت
+- آخرین به‌روزرسانی ۱۴۰۴/۱۰/۲۱
+- نظر (2451692931، ۱ ستاره): «خیلی بد بود نصف نکنید اصلن حسله سر ور یکی ستاره هم زیاده»
+
+## 6) نمونه فهرست برنامه‌های مرتبط در کافه‌بازار (فقط عنوان و امتیاز)
+منبع: همان صفحه کافه‌بازار بالا (بخش «برنامه‌های مرتبط» و «دیگران نصب کرده‌اند»)
+
+- Doctor Games - Hospital · ۳
+- Happy Dr.Mania - Doctor game · ۳٫۲
+- بازی دخترانه دکتری · ۳٫۶
+- Kids became a Doctor · ۴٫۲
+- Kids doctor: Hospital for doll · ۴٫۳
+- Sports Injuries Doctor Games · ۲٫۴
+- بازی کلینیک بچه ها · ۴٫۱
+- بازی دندان پزشک کودکان · ۴٫۱
+- دکتر گوش - بازی دکتری کودکانه · ۳٫۴
+
+> خوانش: تعداد عناوین دکتری کودک در فروشگاه ایرانی زیاد است، اما در این نمونه هیچ‌کدام سه‌بعدی، آفلاینِ بدون تبلیغ یا ویژه زیر ۱۰ سال ادعا نکرده‌اند؛ این ادعاها از عنوان صفحات قابل تأیید نیستند و نیاز به بررسی هر اپ دارد.

@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-12-10T12:28:00.865Z",
+  "command": "npm pack --silent -> dist/dr-kids-3d-1.0.0.tgz",
+  "artifacts": [
+    {
+      "file": "dist/dr-kids-3d-1.0.0.tgz",
+      "sha256": "3811022536b938cba1931e844b8132dcd422d2cef19c48378b2fce9446a10fdb",
+      "bytes": 214436
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+[23738:23738:1210/160234.353904:ERROR:./../src/base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches
+[23737:23737:1210/160234.353938:ERROR:./../src/base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches
+[23728:23744:1210/160234.389901:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /data/data/com.termux/files/usr/var/run/dbus/system_bus_socket: No such file or directory
+[23728:23744:1210/160234.390114:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23742:1210/160234.391256:ERROR:./../src/base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches
+[23728:23744:1210/160234.403540:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /data/data/com.termux/files/usr/var/run/dbus/system_bus_socket: No such file or directory
+[23728:23744:1210/160234.404300:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /data/data/com.termux/files/usr/var/run/dbus/system_bus_socket: No such file or directory
+[23728:23744:1210/160234.404426:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /data/data/com.termux/files/usr/var/run/dbus/system_bus_socket: No such file or directory
+[23728:23744:1210/160234.404465:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23744:1210/160234.412527:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23750:1210/160234.424134:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23750:1210/160234.424201:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23750:1210/160234.424232:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23757:1210/160234.447450:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23759: Permission denied (13)
+[23728:23744:1210/160234.485570:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23744:1210/160234.617035:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23757:1210/160234.619266:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23791: Permission denied (13)
+[23728:23757:1210/160234.732790:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23819: Permission denied (13)
+[23728:23757:1210/160234.810894:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23828: Permission denied (13)
+[23728:23728:1210/160234.817685:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23744:1210/160234.817828:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23728:1210/160234.817855:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23744:1210/160234.817941:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23728:1210/160234.818507:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23757:1210/160234.823921:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23830: Permission denied (13)
+[23728:23728:1210/160234.826499:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23728:1210/160234.847866:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23728:1210/160234.856194:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23744:1210/160234.857711:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23744:1210/160234.858031:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /data/data/com.termux/files/usr/var/run/dbus/system_bus_socket: No such file or directory
+[23728:23744:1210/160234.858243:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /data/data/com.termux/files/usr/var/run/dbus/system_bus_socket: No such file or directory
+[23728:23728:1210/160234.866977:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23744:1210/160234.867301:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23728:1210/160234.870738:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: 
+[23728:23728:1210/160234.880406:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23744:1210/160234.880672:ERROR:./../src/dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[23728:23728:1210/160234.891284:ERROR:./../src/dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[23728:23757:1210/160234.927410:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23873: Permission denied (13)
+[23728:23757:1210/160234.946234:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23875: Permission denied (13)
+[23728:23757:1210/160234.971687:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23880: Permission denied (13)
+[23728:23757:1210/160235.106761:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23911: Permission denied (13)
+[23728:23757:1210/160235.198553:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23937: Permission denied (13)
+[23728:23757:1210/160235.204544:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23939: Permission denied (13)
+[23759:23759:1210/160236.248235:ERROR:./../src/gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xb400006acb1a8000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1210/160236.352058:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/160236.352465:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/160236.353806:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/160236.354194:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[23939:23939:1210/160236.449601:ERROR:../src/gpu/ipc/client/command_buffer_proxy_impl.cc:476] GPU state invalid after WaitForGetOffsetInRange.
+[23728:23728:1210/160236.453041:ERROR:./../src/content/browser/gpu/gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=11
+[23728:23757:1210/160236.467573:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 23994: Permission denied (13)
+[23994:23994:1210/160236.652889:ERROR:./../src/gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xb400006f572ea600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1210/160236.763197:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/160236.763614:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/160236.766835:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[1210/160236.767771:ERROR:../src/third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+[23939:23939:1210/160236.866694:ERROR:../src/gpu/ipc/client/command_buffer_proxy_impl.cc:476] GPU state invalid after WaitForGetOffsetInRange.
+[23728:23728:1210/160236.870832:ERROR:./../src/content/browser/gpu/gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=11
+[23728:23757:1210/160236.886083:ERROR:./../src/content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 24018: Permission denied (13)

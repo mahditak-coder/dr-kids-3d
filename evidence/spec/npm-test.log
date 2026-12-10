@@ -1,0 +1,25 @@
+npm notice run dr-kids-3d@1.0.0 test
+npm notice run node --test test/unit test/integration
+✔ every local asset referenced by index.html exists (4.797708ms)
+✔ the 3D engine is vendored locally with its MIT license (offline play) (1.382864ms)
+✔ main entry imports only files that exist (5.779583ms)
+✔ the game ships no network calls and no runtime dependencies (1.738333ms)
+✔ there are exactly five levels, each with a playable sequence (7.941771ms)
+✔ a child can finish all five levels and earn all stars (6.020782ms)
+✔ progress reports level and step positions (0.973906ms)
+✔ a wrong tool does not advance and costs a star (0.628125ms)
+✔ tapping without the right tool is rejected with a hint (0.591719ms)
+✔ a wrong body part is a mistake but never a dead end (0.581875ms)
+✔ picking the right tool during a tap step is allowed without a mistake (0.59776ms)
+✔ a wrong answer is rejected, the correct one advances (0.83375ms)
+✔ two mistakes still complete the level with two stars (1.004531ms)
+✔ many mistakes give one star, never zero (1.04776ms)
+✔ restart clears everything (0.779688ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 598.087761
